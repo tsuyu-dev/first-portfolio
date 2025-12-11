@@ -8,3 +8,52 @@ body {
     color: #333;
 
 }
+
+/* section */
+.section {
+    padding: 30px 15px;
+}
+.section.section-secondary {
+    background-color: #efefef;
+}
+.section-headline  {
+    text-align: center;
+    font-size: 40px;
+    font-weight:  bold;
+    margin: 0 0 40px 0;
+}
+
+/* about */
+.about {
+    margin: 0;
+    display: flex;
+}
+.about-caption {
+    padding-left: 15px;
+}
+.about-headline {
+    margin: 0 0 20px;
+    font-size: 30px;
+}
+
+/* grid */
+.grid {
+    padding: 0;
+    margin: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.grid-item {
+    list-style: none;
+
+}
+.grid-col-2 > .grid-item {
+    width: 50%;
+}
+.grid-col-3 > .grid-item {
+    width: 33.3%;
+}
+.grid-col-4 > .grid-item {
+    width: 25%;
+}
